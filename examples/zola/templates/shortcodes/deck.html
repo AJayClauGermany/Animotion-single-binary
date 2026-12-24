@@ -1,0 +1,7 @@
+{%- set as = as | default(value="component") -%}
+{%- if as == "iframe" -%}
+<iframe src="{{ get_url(path='decks/' ~ name ~ '.html') }}" title="{{ name }}" loading="lazy" allowfullscreen style="width: 100%; aspect-ratio: {{ ratio | default(value='960 / 700') | safe }}; border: 0"></iframe>
+{%- else -%}
+<animotion-{{ name }} style="display: block"></animotion-{{ name }}>
+<script type="module" src="{{ get_url(path='decks/' ~ name ~ '.js') }}"></script>
+{%- endif %}

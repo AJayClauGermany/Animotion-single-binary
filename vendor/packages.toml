@@ -1,0 +1,153 @@
+# npm packages embedded in the binary. `cargo xtask vendor` downloads each one, checks it against
+# `integrity`, and packs the files matching `include` into `vendor/npm/`.
+# `svelte` must stay on the version rsvelte reproduces (`rsvelte_svelte_compile::VERSION`).
+
+[[package]]
+name = "svelte"
+version = "5.62.0"
+integrity = "sha512-L1nb+G4M1A5+1K6SPoCyTlW7wXLnt8TtwZQ9s2bUFetWw1ydMzMFpjeQNuGPetUfkV54c4z9IBw1Yf/2ZrvIzA=="
+include = ["package.json", "LICENSE.md", "src/*.js", "src/internal/*.js", "src/internal/client/**/*.js", "src/internal/flags/**/*.js", "src/internal/shared/**/*.js", "src/animate/**/*.js", "src/attachments/**/*.js", "src/easing/**/*.js", "src/events/**/*.js", "src/legacy/**/*.js", "src/motion/**/*.js", "src/reactivity/**/*.js", "src/store/**/*.js", "src/transition/**/*.js", "src/action/**/*.js"]
+
+[[package]]
+name = "esm-env"
+version = "1.2.2"
+integrity = "sha512-Epxrv+Nr/CaL4ZcFGPJIYLWFom+YeV1DqMLHJoEd9SYRxNbaFruBwfEX/kkHUJf55j2+TUbmDcmuilbP1TmXHA=="
+include = ["package.json", "LICENSE", "*.js"]
+
+[[package]]
+name = "@animotion/core"
+version = "1.5.3"
+integrity = "sha512-yKh7bAhKyERs9qTjfq+cNc+GL7ExthfLSlgQHxvLjOxavJ7BYva+/lSFizp8kWul9oupXS5fBprafOzVIExImQ=="
+include = ["package.json", "LICENSE", "dist/**/*.svelte", "dist/**/*.js", "dist/**/*.css"]
+
+[[package]]
+name = "@animotion/motion"
+version = "2.0.3"
+integrity = "sha512-qTzTjHYsPBwAzuWHxM3PwQp+ojGGWZJPJkwMmRsHF7N4sIIW1+iFhLCPl+RYdKRAaox9FBPPCszlZpA1YE92SQ=="
+include = ["package.json", "LICENSE", "dist/**/*.js"]
+
+[[package]]
+name = "d3-interpolate"
+version = "3.0.2"
+integrity = "sha512-IRzGU62DtxhvsnSTWMQIdnoZ6gA+BCWwBon1EJI6SjoN595799b6z/QRBzXfFhE8iupUPp3042yBNo0STPqnzQ=="
+include = ["package.json", "LICENSE", "dist/d3-interpolate.mjs"]
+
+[[package]]
+name = "d3-color"
+version = "3.1.1"
+integrity = "sha512-lfab8x0Bj0UO7SNsY8dZSbNIA6ipbkE3X0NG9nqjCu6CfCHZseuDnOSJY7hidKrjpP++i1M2qT+FlAdPKYRilA=="
+include = ["package.json", "LICENSE", "dist/d3-color.mjs"]
+
+[[package]]
+name = "reveal.js"
+version = "6.0.1"
+integrity = "sha512-9eacArNIgqO2HGWOK+93gJNn+gvdGDVbSq+i2u3Ja9kjiHps0XNLpgYTZTYjKRH91uXy3clGimeGiw4umHG/tg=="
+include = ["package.json", "LICENSE", "dist/reveal.mjs", "dist/*.css", "dist/plugin/*.mjs", "dist/plugin/highlight/*.css"]
+
+[[package]]
+name = "@shikijs/core"
+version = "4.3.1"
+integrity = "sha512-ANMDxuaPsNMdDC1m4vfvhlDmJweMwkE5XitTwrq2rWHx5jM+dlm4MmHt2PP6t0uejfR77SuhrhJ0zEijIF/uhA=="
+include = ["package.json", "LICENSE", "dist/**/*.mjs"]
+
+[[package]]
+name = "@shikijs/primitive"
+version = "4.3.1"
+integrity = "sha512-CXQRQOYy1leqQ8ceTeJdmXv/bsUY++6QyLpXJ94LZAAYj5X2SKRdc5ipguv4NPyGVKItB2PPwUpRNe0Sjh5S1A=="
+include = ["package.json", "LICENSE", "dist/**/*.mjs"]
+
+[[package]]
+name = "@shikijs/types"
+version = "4.3.1"
+integrity = "sha512-CHFxE0jztBIZRHH6gxXE7DXUCFXjReEGxZ/j0rfSLGKZuwp2xBYycEP14875DSa9KLL/6700oxIq6oO6ef9K2g=="
+include = ["package.json", "LICENSE", "dist/**/*.mjs"]
+
+[[package]]
+name = "@shikijs/engine-javascript"
+version = "4.3.1"
+integrity = "sha512-JBItcnPuYq7jVJdZo/vMj94r+szT7XEjHFX+mvFDGSEIbVAXAGyHAHzhbWzpGOwYidCZrErJLLgn2PVeiokHnQ=="
+include = ["package.json", "LICENSE", "dist/**/*.mjs"]
+
+[[package]]
+name = "@shikijs/langs"
+version = "4.3.1"
+integrity = "sha512-m0l9nsDqgBHvbZbk7A0/kXz/impK3uB/c6rAn6Gpg/uPtdZRQ+alsN/17MU5thb68XTj/4DxkZAotrM0GGSpDQ=="
+include = ["package.json", "LICENSE", "dist/*.mjs"]
+
+[[package]]
+name = "@shikijs/themes"
+version = "4.3.1"
+integrity = "sha512-dgpoJ4WqNi2yTmizQHBJ5zcX6j2lE6icN/0yt4l1kkf16jrY/pwPLoTb1ETsWMz0OBLf9ZNvwmxft+cH+N9qSA=="
+include = ["package.json", "LICENSE", "dist/*.mjs"]
+
+[[package]]
+name = "@shikijs/magic-move"
+version = "4.3.1"
+integrity = "sha512-MZ2Zvb8NuCJWYYJbjCeygeMh2qReF40beuWUTGuBpNZPKQA1j+rJaQ+dctZgt6arTB80pbIVsgjcadpALASvxA=="
+include = ["package.json", "LICENSE", "dist/core.mjs", "dist/renderer.mjs", "dist/types.mjs"]
+
+[[package]]
+name = "@shikijs/vscode-textmate"
+version = "10.1.0"
+integrity = "sha512-cVBuhDQjBZaNMTwBquYfPydrUP+E3hE6oYGasx8h6ZrODIM7/r+gxLDXdd66oszbrggZHEntdE6j+5gYIVyMWQ=="
+include = ["package.json", "LICENSE*", "dist/**/*.js", "dist/**/*.mjs"]
+
+[[package]]
+name = "oniguruma-parser"
+version = "0.12.2"
+integrity = "sha512-6HVa5oIrgMC6aA6WF6XyyqbhRPJrKR02L20+2+zpDtO5QAzGHAUGw5TKQvwi5vctNnRHkJYmjAhRVQF2EKdTQw=="
+include = ["package.json", "LICENSE", "dist/**/*.js"]
+
+[[package]]
+name = "oniguruma-to-es"
+version = "4.3.6"
+integrity = "sha512-csuQ9x3Yr0cEIs/Zgx/OEt9iBw9vqIunAPQkx19R/fiMq2oGVTgcMqO/V3Ybqefr1TBvosI6jU539ksaBULJyA=="
+include = ["package.json", "LICENSE", "dist/esm/**/*.js"]
+
+[[package]]
+name = "regex"
+version = "6.1.0"
+integrity = "sha512-6VwtthbV4o/7+OaAF9I5L5V3llLEsoPyq9P1JVXkedTP33c7MfCG0/5NOPcSJn0TzXcG9YUrR0gQSWioew3LDg=="
+include = ["package.json", "LICENSE", "dist/esm/regex.js", "src/**/*.js"]
+
+[[package]]
+name = "regex-recursion"
+version = "6.0.2"
+integrity = "sha512-0YCaSCq2VRIebiaUviZNs0cBz1kg5kVS2UKUfNIx8YVs1cN3AV7NTctO5FOKBA+UT2BPJIWZauYHPqJODG50cg=="
+include = ["package.json", "LICENSE", "src/**/*.js"]
+
+[[package]]
+name = "regex-utilities"
+version = "2.3.0"
+integrity = "sha512-8VhliFJAWRaUiVvREIiW2NXXTmHs4vMNnSzuJVhscgmGav3g9VDxLrQndI3dZZVVdp0ZO/5v0xmX516/7M9cng=="
+include = ["package.json", "LICENSE", "src/**/*.js"]
+
+[[package]]
+name = "diff-match-patch-es"
+version = "1.0.1"
+integrity = "sha512-KhSofrZDERg/NE6Nd+TK53knp2qz0o2Ix8rhkXd3Chfm7Wlo58Eq/juNmkyS6bS+3xS26L3Pstz3BdY/q+e9UQ=="
+include = ["package.json", "LICENSE", "dist/**/*.mjs"]
+
+[[package]]
+name = "ohash"
+version = "2.0.12"
+integrity = "sha512-65S/5gk9YSsaRjcyf7Nfa6h/d3E8/1gslpXfI4W7Dxn/oap8IKRuNT5VXkLQ1YFKIEg4apRY4Pj6aiwFzrDdmw=="
+include = ["package.json", "LICENSE", "dist/**/*.mjs"]
+
+[[package]]
+name = "tailwindcss"
+version = "4.3.3"
+integrity = "sha512-gOhV3P7ufE62QDGg1zVaTgCR+EtPv92k2nIhVcVKcLmxT1sUBsQGhnZj175j+MqRt4zLF7ic+sCYjfhxMxj7YQ=="
+include = ["package.json", "LICENSE", "dist/lib.js", "*.css"]
+
+[[package]]
+name = "@fontsource/atkinson-hyperlegible"
+version = "5.2.8"
+integrity = "sha512-HciLcJ5DIK/OVOdo71EbEN4NnvDFlp6/SpAxtcbWf2aAdcsOuPqITxj5KNEXb48qSPSdnnZdGGnSJChPKi3/bA=="
+include = ["package.json", "LICENSE", "*.css", "files/*.woff2"]
+
+[[package]]
+name = "@fontsource/monaspace-neon"
+version = "5.2.5"
+integrity = "sha512-TjSSuHC37DroyhP5YCKRCAxdUb3In/uqHzqqW/8Ul+JWilz37d8lr8jFeapnbD3QdYXgiQoU2Rf/CmTdyl06DA=="
+include = ["package.json", "LICENSE", "*.css", "files/*-400-*.woff2", "files/*-700-*.woff2"]

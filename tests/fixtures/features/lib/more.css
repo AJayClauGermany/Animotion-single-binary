@@ -1,0 +1,4 @@
+output {
+	letter-spacing: var(--from-root);
+	background-image: url('./dot.png');
+}

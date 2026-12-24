@@ -1,0 +1,4 @@
+# The build embeds these files, and tests compare against them.
+* text=auto eol=lf
+*.zst binary
+*.png binary

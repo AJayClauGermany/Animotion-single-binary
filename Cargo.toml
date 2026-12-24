@@ -1,0 +1,39 @@
+[workspace]
+members = ["xtask"]
+
+[package]
+name = "animotion"
+version = "0.1.0"
+edition = "2024"
+license = "BSL-1.0"
+description = "Animotion slides and Svelte widgets for any website, from a single binary. No Node, Bun or Deno."
+repository = "https://github.com/AJayClauGermany/Animotion-single-binary"
+exclude = ["/examples"]
+
+[dependencies]
+anyhow = "1"
+arcstr = "1"
+base64 = "0.22"
+clap = { version = "4", features = ["derive"] }
+lightningcss = { version = "=1.0.0-alpha.72", features = ["visitor"] }
+notify = "8"
+regex = "1"
+rolldown = "=1.6.0"
+rolldown_common = "=1.6.0"
+rolldown_error = "=1.6.0"
+rquickjs = "0.15"
+# The Svelte compiler. Its repository also holds a 1.3 GB test corpus, so the first fetch is slow.
+rsvelte_kernel = { git = "https://github.com/baseballyama/rsvelte", rev = "20490e3b5413cd14e1aa009d7aaf2cdc1e9b7a57" }
+rsvelte_svelte_compile = { git = "https://github.com/baseballyama/rsvelte", rev = "20490e3b5413cd14e1aa009d7aaf2cdc1e9b7a57" }
+ruzstd = "0.8"
+serde_json = { version = "1", features = ["preserve_order"] }
+tar = { version = "0.4", default-features = false }
+tokio = { version = "1", features = ["rt-multi-thread"] }
+
+[dev-dependencies]
+tempfile = "3"
+
+[profile.release]
+codegen-units = 1
+lto = "thin"
+strip = true
