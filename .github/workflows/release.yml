@@ -1,10 +1,13 @@
-# Push a tag such as `v0.1.0` to publish binaries. Started by hand, it only builds them.
+# Push a tag such as `v0.1.0` to publish binaries. Started by hand, or by a pull request that changes
+# what they are built from, it only builds them: they are under "Artifacts" on the run's page.
 name: Release
 
 on:
   push:
     tags: ["v*"]
   workflow_dispatch:
+  pull_request:
+    paths: [Cargo.lock, rust-toolchain.toml, .github/workflows/release.yml]
 
 permissions:
   contents: read
