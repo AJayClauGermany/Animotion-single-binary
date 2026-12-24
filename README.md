@@ -33,10 +33,12 @@ Download a binary from the releases page once there is a release, or build one w
 [Rust](https://rustup.rs) and a C compiler:
 
 ```sh
-cargo install --locked --git https://github.com/AJayClauGermany/Animotion-single-binary animotion
+git clone https://github.com/AJayClauGermany/Animotion-single-binary
+cargo install --locked --path Animotion-single-binary
 ```
 
-The first build downloads a lot, because the Svelte compiler's repository has a large test corpus.
+`cargo install --git` does not work: this repository uses SHA-256 object IDs, which Cargo cannot
+fetch. The first build downloads a lot, because the Svelte compiler's repository has a large test corpus.
 
 ## Use
 
