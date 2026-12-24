@@ -1,0 +1,97 @@
+/* Animotion's starter `app.css`, minus the fonts, which the build adds when they are used. */
+@import '@animotion/core/theme';
+
+@layer reset {
+	/* Keeps the site's inherited styles (line height, alignment, …) out of an embedded deck. */
+	.animotion-embed {
+		all: initial;
+		display: block;
+	}
+}
+
+@layer presentation {
+	:root {
+		--r-background-color: oklch(20% 0.01 272);
+		--r-main-font: 'Atkinson Hyperlegible';
+		--r-main-font-size: 42px;
+		--r-main-color: oklch(98% 0.02 272);
+		--r-heading-font: 'Atkinson Hyperlegible';
+		--r-code-font: 'Monaspace Neon';
+		--r-link-color: oklch(90.54% 0.15 194);
+	}
+
+	.hidden {
+		display: none;
+	}
+}
+
+.reveal.animotion-embed {
+	width: 100%;
+	height: auto;
+	outline-offset: 2px;
+
+	&:focus-visible {
+		outline: 2px solid var(--r-link-color);
+	}
+
+	&:fullscreen {
+		height: 100%;
+		aspect-ratio: auto !important;
+	}
+}
+
+html {
+	view-transition-name: none;
+}
+
+:root,
+::view-transition {
+	--ease: linear(
+		0 0%, 0.0036 9.62%, 0.0185 16.66%, 0.0489 23.03%, 0.0962 28.86%, 0.1705 34.93%, 0.269 40.66%,
+		0.3867 45.89%, 0.5833 52.95%, 0.683 57.05%, 0.7829 62.14%, 0.8621 67.46%, 0.8991 70.68%,
+		0.9299 74.03%, 0.9545 77.52%, 0.9735 81.21%, 0.9865 85%, 0.9949 89.15%, 1 100%
+	);
+	--view-transition-duration: 0.6s;
+}
+
+::view-transition-group(*) {
+	animation-duration: var(--view-transition-duration);
+	animation-timing-function: var(--ease);
+}
+
+::view-transition-new(*):only-child {
+	animation: scale-in var(--view-transition-duration) var(--ease);
+}
+
+::view-transition-old(*):only-child {
+	animation: scale-out var(--view-transition-duration) var(--ease);
+}
+
+@keyframes scale-in {
+	from {
+		scale: 0;
+		opacity: 0;
+	}
+}
+
+@keyframes scale-out {
+	to {
+		scale: 0;
+		opacity: 0;
+	}
+}
+
+@keyframes rotate {
+	from {
+		opacity: 0;
+	}
+	20% {
+		rotate: 0deg;
+	}
+	40% {
+		opacity: 1;
+	}
+	to {
+		rotate: 360deg;
+	}
+}

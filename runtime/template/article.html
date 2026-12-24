@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{name}}</title>
+<style>
+	/* Loud on purpose: a site's styles should not reach into a deck, nor the other way around. */
+	:root { color-scheme: light; font-size: 20px; }
+	body { font: 1rem/1.8 Georgia, serif; max-width: 48rem; margin: 3rem auto; padding: 0 1rem; color: #222; background: #fffdf8; }
+	p { margin: 1.2em 0; }
+	h1, h2 { font-weight: normal; letter-spacing: -0.02em; }
+	code { background: #f1ece0; padding: 0.1em 0.3em; }
+	iframe { width: 100%; aspect-ratio: 960 / 700; border: 0; }
+	{{tag}} { display: block; }
+</style>
+</head>
+<body>
+<h1>A blog post</h1>
+<p>This page stands in for your site. Below is <code>{{name}}</code> as a web component. Click it, then use the arrow keys.</p>
+<{{tag}}></{{tag}}>
+<script type="module" src="/{{name}}.js"></script>
+<p>The post goes on around the deck, and keeps its own styles.</p>
+<h2>In an iframe</h2>
+<iframe src="/{{name}}.html" title="{{name}}" allowfullscreen loading="lazy"></iframe>
+<p>Or open <a href="/{{name}}.html">the page itself</a>.</p>
+</body>
+</html>

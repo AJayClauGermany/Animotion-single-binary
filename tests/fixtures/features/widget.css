@@ -1,0 +1,9 @@
+@import './lib/more.css';
+
+@theme {
+	--color-brand: rgb(1 2 3);
+}
+
+:root {
+	--from-root: 7px;
+}
